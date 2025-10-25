@@ -1,6 +1,6 @@
 # Pagine web espiral
 As an active member of the Espiral Association, I’ve had the opportunity to contribute to several projects aimed at raising awareness and improving mental health in our community
-[gist](https://gist.github.com/PurpleBooth/109311bb0361f32d87a2). But the page cannot open anymore so that is why I have moved it here.
+
 
 ## Getting Started
 One of these is a short film that explores how, in certain situations, mental health issues can arise. This video, featured on our website, is my own creation and reflects real stories and emotions that many people silently face.
